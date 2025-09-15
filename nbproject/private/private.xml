@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/src/java/util/DBConnection.java</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/profile.jsp</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/src/java/controller/ProfileServlet.java</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/contact.jsp</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/src/java/controller/OrderServlet.java</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/src/java/model/Admin.java</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/src/java/dao/AdminDAO.java</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/image/imag3.jpg</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/src/java/controller/UserServlet.java</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/src/java/model/Category.java</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/src/java/dao/CategoryDAO.java</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/image/laptops/lap4.jpg</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/image/imag2.jpg</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/fashion.jsp</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/electronics.jsp</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/productDetails.jsp</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/payment.jsp</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/success.jsp</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/supportsuccess.jsp</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/src/java/controller/ContactServlet.java</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/src/java/controller/AddToCartServlet.java</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/src/java/controller/RemoveFromCartServlet.java</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/image/products/smartwatch.jpeg</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/image/products/bracelet.jpg</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/image/products/watch1.jpg</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/image/products/bracelet1.jpg</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/image/products/laptop.jpeg</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/image/products/ear.jpeg</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/image/products/phone.jpg</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/dashboard.jsp</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/manageProducts.jsp</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/manageUsers.jsp</file>
+            <file>file:/C:/Users/bharg/OneDrive/ドキュメント/NetBeansProjects/ajavaecommerceproject/web/manageOrders.jsp</file>
+        </group>
+    </open-files>
+</project-private>
